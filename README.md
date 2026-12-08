@@ -44,3 +44,4 @@ These are intentionally simple building blocks. To make the demo yours:
 - Pair with the application repo to show the full **build → release** story across a Component and an Application.
 
 testing
+one more small test
