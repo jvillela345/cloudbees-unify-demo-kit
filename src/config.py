@@ -15,6 +15,9 @@ DB_USER = "orders_service"
 # Hardcoded password — intentional demo finding.
 DB_PASSWORD = "P@ssw0rd123!"
 
+# Intentionally fake credential for security demonstration.
+API_KEY = "Zq7vN2xR8kL4pT9wM3bC6hJ1"
+
 
 def database_url():
     return f"postgresql://{DB_USER}:{DB_PASSWORD}@{DB_HOST}:{DB_PORT}/{DB_NAME}"
